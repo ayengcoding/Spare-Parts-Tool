@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Spare Parts Chrome Extension</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --badge-text: #1e40af;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #020617;
+        --card: #0f172a;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --accent-soft: rgba(37, 99, 235, 0.16);
+        --badge-text: #93c5fd;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 40px;
+      box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+    }
+    @media (max-width: 640px) {
+      .container { padding: 24px 20px; }
+    }
+    .header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--badge-text);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 10px 0 16px;
+    }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      background: var(--accent-soft);
+      color: var(--badge-text);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .summary-box {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 18px 0 24px;
+    }
+    .summary-box p {
+      margin: 0;
+      color: var(--text);
+      font-size: 14.5px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="badge">Chrome Web Store Privacy Policy</div>
+      <h1>Privacy Policy for Spare Parts</h1>
+      <p class="meta">Effective Date: December 6, 2026 &middot; Publisher: arielskie12345</p>
+    </header>
+
+    <div class="summary-box">
+      <p>
+        <strong>Short Summary:</strong> Spare Parts runs 100% locally in your Chrome browser. It does not collect, sell, transmit, or share personal information, credentials, or browsing activity with any developer server or third party.
+      </p>
+    </div>
+
+    <h2>1. Overview &amp; Single Purpose</h2>
+    <p>
+      <strong>Spare Parts</strong> is a productivity browser extension designed to monitor internal AIMS spare parts inventory availability across configured plants (MPH4 - ADGT and MPH3 - ADPI) and notify users or authorized internal dashboards when out-of-stock or pending spare parts are replenished.
+    </p>
+
+    <h2>2. Data Stored Locally</h2>
+    <p>
+      All extension state stays strictly inside Chrome's built-in local storage (<code>chrome.storage.local</code>) on your device. Stored items are limited to:
+    </p>
+    <ul>
+      <li><strong>Material Codes &amp; Watchlists:</strong> Part codes you enter or sync from an authorized dashboard, along with pending repair notes and ticket references.</li>
+      <li><strong>Cached Stock Results:</strong> Latest checked stock quantities (Qty On Hand, Available, Min/Max, Bin Location, and status) and local restock alert history.</li>
+      <li><strong>User Preferences:</strong> Selected target plant, filter choices, theme mode (Light/Dark), and floating button position/visibility settings.</li>
+    </ul>
+
+    <h2>3. Data Collection, Sale &amp; Third-Party Sharing</h2>
+    <ul>
+      <li>We do <strong>not</strong> collect personally identifiable information, account passwords, cookies, financial data, or general web browsing history.</li>
+      <li>We do <strong>not</strong> use analytics trackers, advertising SDKs, or external telemetry endpoints.</li>
+      <li>We do <strong>not</strong> sell, rent, or transfer any user data to third parties.</li>
+    </ul>
+
+    <h2>4. Network Requests &amp; Dashboard Bridge</h2>
+    <p>
+      Spare Parts only communicates with the specific intranet and authorized dashboard origins configured in <code>manifest.json</code>:
+    </p>
+    <ul>
+      <li><strong>AIMS Inventory Lookups (<code>adgtwebapps.ad.analog.com</code>):</strong> Requests material stock pages directly from your browser using your existing authenticated corporate/intranet session cookies. Credentials are never read or stored by the extension.</li>
+      <li><strong>Authorized Dashboard Bridge (<code>intdashboards.pages.dev</code>):</strong> When you open an authorized dashboard tab, the extension relays stock status and restock alerts locally within your browser via <code>window.postMessage</code> so pending spare parts update in real time.</li>
+    </ul>
+
+    <h2>5. Chrome Permissions Used</h2>
+    <ul>
+      <li><code>activeTab</code> &amp; <code>scripting</code>: Opens the in-page slide-out Spare Parts drawer when triggered by the user and enables local page-to-extension bridge messaging.</li>
+      <li><code>storage</code>: Persists your material code list, filters, UI preferences, pending parts, and cached stock results locally in <code>chrome.storage.local</code>.</li>
+      <li><code>alarms</code>: Runs the periodic 5-minute background stock check for monitored and pending parts.</li>
+      <li><code>notifications</code>: Displays Chrome desktop alerts when a monitored 0-stock or pending part returns to stock.</li>
+      <li><code>sidePanel</code>: Renders the Spare Parts monitor inside Chrome's native Side Panel.</li>
+    </ul>
+
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>
+      Because all data is stored locally in your browser, you remain in full control at all times. You can clear your watchlist and cached results directly inside the extension using the <strong>Clear</strong> button, or remove all extension storage completely by uninstalling <strong>Spare Parts</strong> from Chrome.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      If future updates introduce changes to permissions or local storage behavior, this Privacy Policy will be updated with a revised effective date.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>
+      If you have questions about this Privacy Policy or the Spare Parts extension, contact:
+      <a href="mailto:arielskie12345@gmail.com">arielskie12345@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 Spare Parts Chrome Extension. Hosted for Chrome Web Store compliance.
+    </footer>
+  </main>
+</body>
+</html>
